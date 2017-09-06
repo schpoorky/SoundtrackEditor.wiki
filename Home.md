@@ -1,0 +1,1 @@
+See https://github.com/pizzaoverhead/SoundtrackEditor/wiki
